@@ -1,0 +1,10 @@
+{
+  "Installs Autodesk Fusion with settings and a Proton version made for it, handles the browser sign-in, and connects a SpaceMouse.": "Telepíti az Autodesk Fusiont a hozzá való beállításokkal és Proton-verzióval, kezeli a böngészős bejelentkezést, és csatlakoztatja a SpaceMouse-t.",
+  "Move the view with a SpaceMouse. Needs the SpaceMouse driver, which is a separate download.": "A nézet mozgatása SpaceMouse-szal. Kell hozzá a SpaceMouse-illesztő, ami külön tölthető le.",
+  "Sign-in happens in your browser. When the browser asks to open the link, allow it.": "A bejelentkezés a böngésződben történik. Ha a böngésző rákérdez a hivatkozás megnyitására, engedélyezd.",
+  "Working": "Működik",
+  "The driver runs, but no SpaceMouse is plugged in.": "Az illesztő fut, de nincs csatlakoztatva SpaceMouse.",
+  "A SpaceMouse is plugged in, but its driver isn't running. Install the SpaceMouse driver (froccs-spacemouse).": "Csatlakoztatva van egy SpaceMouse, de az illesztője nem fut. Telepítsd a SpaceMouse-illesztőt (froccs-spacemouse).",
+  "Use less of the processor": "Kevesebb processzorhasználat",
+  "Keeps the view smooth, above all on laptops: Fusion runs on 6 cores at most. Turn it off for long calculations such as toolpaths or rendering on this computer.": "Simább nézetmozgatás, főleg laptopon: a Fusion legfeljebb 6 magon fut. Hosszú számításokhoz (szerszámpályák, helyi renderelés) kapcsold ki."
+}

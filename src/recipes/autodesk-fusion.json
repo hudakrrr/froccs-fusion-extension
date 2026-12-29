@@ -1,0 +1,66 @@
+{
+  "name": "Autodesk Fusion",
+  "match": "fusion",
+  "dotnet": true,
+  "graphics": "dxvk",
+  "winver": "win11",
+  "verbs": [],
+  "dll_overrides": {
+    "adpclientservice.exe": "disabled",
+    "bcp47langs": "disabled",
+    "msvcp140": "native,builtin",
+    "vcruntime140": "native,builtin",
+    "vcruntime140_1": "native,builtin",
+    "concrt140": "native,builtin",
+    "vcomp140": "native,builtin",
+    "atl140": "native,builtin"
+  },
+  "registry": [
+    [
+      "HKCU\\Software\\Wine\\AppDefaults\\AdCefWebBrowser_dpiAware.exe\\DllOverrides",
+      "d3d9",
+      "REG_SZ",
+      "builtin"
+    ]
+  ],
+  "env": {
+    "QTWEBENGINE_DISABLE_SANDBOX": "1"
+  },
+  "file_types": [
+    "f3d",
+    "f3z"
+  ],
+  "protocols": [
+    "adskidmgr"
+  ],
+  "main_exe": "Fusion360.exe",
+  "files": {
+    "AppData/Roaming/Autodesk/Neutron Platform/Options/NMachineSpecificOptions.xml": "<?xml version=\"1.0\" encoding=\"UTF-16\" standalone=\"no\" ?>\n<OptionGroups>\n  <CompatibilityGroup SchemaVersion=\"2\">\n    <graphicsApiOptionId UserName=\"Qt Rendering Hardware Interface API\" Value=\"OpenGL\"/>\n    <spacemouseDriverOptionId UserName=\"SpaceMouse driver\" Value=\"0\"/>\n  </CompatibilityGroup>\n</OptionGroups>\n"
+  },
+  "settings": {
+    "versioned": true,
+    "patient": true,
+    "ntsync": true,
+    "fullscreen_fix": false,
+    "match_resolution": false
+  },
+  "installer": {
+    "name": "Autodesk Fusion",
+    "url": "https://dl.appstreaming.autodesk.com/production/installers/Fusion%20Admin%20Install.exe",
+    "file": "Fusion Admin Install.exe",
+    "match": "fusion.*admin.*install",
+    "args": [
+      "--quiet"
+    ],
+    "size_mb": 1600
+  },
+  "notes": "Sign-in happens in your browser. When the browser asks to open the link, allow it.",
+  "source": "cryinkfly's and Lolig4's Fusion-on-Linux projects (MIT), Lutris Fusion installer",
+  "proton": {
+    "name": "GE-Proton11-Fusion",
+    "file": "GE-Proton11-Fusion.tar.gz",
+    "url": "https://github.com/Lolig4/Autodesk-Fusion-360-for-Linux/releases/download/Version_3/GE-Proton11-Fusion.tar.gz",
+    "sha256": "3da1b263b8b72ab08a2cc3156011b5e9612559d6ac8b0e21d8aadaf0c04f1fa1",
+    "size_mb": 570
+  }
+}

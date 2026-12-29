@@ -1,0 +1,22 @@
+{
+  "id": "fusion",
+  "name": "Autodesk Fusion",
+  "version": "1.1.2",
+  "author": "Fröccs",
+  "min_froccs": "0.7.4",
+  "description": "Installs Autodesk Fusion with settings and a Proton version made for it, handles the browser sign-in, and connects a SpaceMouse.",
+  "options": [
+    {
+      "key": "spacemouse",
+      "title": "3Dconnexion SpaceMouse",
+      "subtitle": "Move the view with a SpaceMouse. Needs the SpaceMouse driver, which is a separate download.",
+      "default": true
+    },
+    {
+      "key": "limit_cores",
+      "title": "Use less of the processor",
+      "subtitle": "Keeps the view smooth, above all on laptops: Fusion runs on 6 cores at most. Turn it off for long calculations such as toolpaths or rendering on this computer.",
+      "default": true
+    }
+  ]
+}
